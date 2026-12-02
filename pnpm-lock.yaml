@@ -33,16 +33,16 @@ importers:
         version: 0.14.0(next@16.4.6(@babel/core@7.29.7)(@playwright/test@1.64.1)(@types/node@26.6.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       '@pantheon-systems/p1-media':
         specifier: ^0.5.2
-        version: 0.5.2(@pantheon-systems/puck-css@0.26.0(@pantheon-systems/pds-toolkit-react@2.0.0-beta.10(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(@tanstack/react-query@5.104.2(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 0.5.2(@pantheon-systems/puck-css@0.26.0(@pantheon-systems/pds-toolkit-react@2.0.0-beta.14(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(@tanstack/react-query@5.104.2(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@pantheon-systems/p1-next-sdk':
         specifier: ^0.26.0
-        version: 0.26.0(@pantheon-systems/pds-toolkit-react@2.0.0-beta.10(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(@tanstack/react-query@5.104.2(react@19.3.1))(@types/react@19.3.0)(next@16.4.6(@babel/core@7.29.7)(@playwright/test@1.64.1)(@types/node@26.6.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 0.26.0(@pantheon-systems/pds-toolkit-react@2.0.0-beta.14(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(@tanstack/react-query@5.104.2(react@19.3.1))(@types/react@19.3.0)(next@16.4.6(@babel/core@7.29.7)(@playwright/test@1.64.1)(@types/node@26.6.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@pantheon-systems/pds-toolkit-react':
-        specifier: 2.0.0-beta.10
-        version: 2.0.0-beta.10(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1)
+        specifier: 2.0.0-beta.14
+        version: 2.0.0-beta.14(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1)
       '@pantheon-systems/puck-css':
         specifier: ^0.26.0
-        version: 0.26.0(@pantheon-systems/pds-toolkit-react@2.0.0-beta.10(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(@tanstack/react-query@5.104.2(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 0.26.0(@pantheon-systems/pds-toolkit-react@2.0.0-beta.14(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(@tanstack/react-query@5.104.2(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@puckeditor/core':
         specifier: ^0.24.0
         version: 0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))
@@ -1264,8 +1264,8 @@ packages:
   '@pantheon-systems/pds-design-tokens@2.0.0-beta.1':
     resolution: {integrity: sha512-JCnZjU0+2ryfbOD2iB+9mFu9sEzC1ZpDAZcE0d719psZAQkZdh4mSIVRdCECBk3iyEznrDdXY4T7+/dwodsJcQ==}
 
-  '@pantheon-systems/pds-toolkit-react@2.0.0-beta.10':
-    resolution: {integrity: sha512-LJbkmhHNUb5mOIsmNPU270uDe36+Ld6/QJYggrj99Ly7mgb+k7Txz9iMOBvzBZGW7N9ckHBmHXsBf+8ZaVh8gA==}
+  '@pantheon-systems/pds-toolkit-react@2.0.0-beta.14':
+    resolution: {integrity: sha512-7+ClQ1cVNcZPjuNyflTdEYvH1lAhIQ9jDpjedyDNONOYggW3HEAVthIdt2TRMEAkYZLermlo1rdVfwfcQMPMew==}
     engines: {node: '>=18.0.0 <=24.x'}
     hasBin: true
     peerDependencies:
@@ -5563,7 +5563,7 @@ snapshots:
   '@dnd-kit/accessibility@3.1.1(react@19.3.1)':
     dependencies:
       react: 19.3.1
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   '@dnd-kit/collision@0.4.0':
     dependencies:
@@ -5577,7 +5577,7 @@ snapshots:
       '@dnd-kit/utilities': 3.2.2(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   '@dnd-kit/dom@0.4.0':
     dependencies:
@@ -5611,7 +5611,7 @@ snapshots:
       '@dnd-kit/core': 6.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@dnd-kit/utilities': 3.2.2(react@19.3.1)
       react: 19.3.1
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   '@dnd-kit/state@0.4.0':
     dependencies:
@@ -5621,7 +5621,7 @@ snapshots:
   '@dnd-kit/utilities@3.2.2(react@19.3.1)':
     dependencies:
       react: 19.3.1
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   '@emnapi/core@1.11.0':
     dependencies:
@@ -6288,10 +6288,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@pantheon-systems/p1-ai-chat@0.11.0(@pantheon-systems/pds-toolkit-react@2.0.0-beta.10(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1))(@pantheon-systems/puck-css@0.26.0(@pantheon-systems/pds-toolkit-react@2.0.0-beta.10(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(@tanstack/react-query@5.104.2(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(@types/react@19.3.0)(react@19.3.1)':
+  '@pantheon-systems/p1-ai-chat@0.11.0(@pantheon-systems/pds-toolkit-react@2.0.0-beta.14(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1))(@pantheon-systems/puck-css@0.26.0(@pantheon-systems/pds-toolkit-react@2.0.0-beta.14(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(@tanstack/react-query@5.104.2(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(@types/react@19.3.0)(react@19.3.1)':
     dependencies:
-      '@pantheon-systems/pds-toolkit-react': 2.0.0-beta.10(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1)
-      '@pantheon-systems/puck-css': 0.26.0(@pantheon-systems/pds-toolkit-react@2.0.0-beta.10(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(@tanstack/react-query@5.104.2(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@pantheon-systems/pds-toolkit-react': 2.0.0-beta.14(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1)
+      '@pantheon-systems/puck-css': 0.26.0(@pantheon-systems/pds-toolkit-react@2.0.0-beta.14(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(@tanstack/react-query@5.104.2(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@puckeditor/core': 0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))
       react: 19.3.1
       react-markdown: 10.1.0(@types/react@19.3.0)(react@19.3.1)
@@ -6303,19 +6303,19 @@ snapshots:
 
   '@pantheon-systems/p1-content-validator@2.5.0': {}
 
-  '@pantheon-systems/p1-media@0.5.2(@pantheon-systems/puck-css@0.26.0(@pantheon-systems/pds-toolkit-react@2.0.0-beta.10(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(@tanstack/react-query@5.104.2(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@pantheon-systems/p1-media@0.5.2(@pantheon-systems/puck-css@0.26.0(@pantheon-systems/pds-toolkit-react@2.0.0-beta.14(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(@tanstack/react-query@5.104.2(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@pantheon-systems/puck-css': 0.26.0(@pantheon-systems/pds-toolkit-react@2.0.0-beta.10(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(@tanstack/react-query@5.104.2(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@pantheon-systems/puck-css': 0.26.0(@pantheon-systems/pds-toolkit-react@2.0.0-beta.14(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(@tanstack/react-query@5.104.2(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@puckeditor/core': 0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@pantheon-systems/p1-next-sdk@0.26.0(@pantheon-systems/pds-toolkit-react@2.0.0-beta.10(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(@tanstack/react-query@5.104.2(react@19.3.1))(@types/react@19.3.0)(next@16.4.6(@babel/core@7.29.7)(@playwright/test@1.64.1)(@types/node@26.6.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@pantheon-systems/p1-next-sdk@0.26.0(@pantheon-systems/pds-toolkit-react@2.0.0-beta.14(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(@tanstack/react-query@5.104.2(react@19.3.1))(@types/react@19.3.0)(next@16.4.6(@babel/core@7.29.7)(@playwright/test@1.64.1)(@types/node@26.6.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@pantheon-systems/css-client': 0.26.0
-      '@pantheon-systems/p1-ai-chat': 0.11.0(@pantheon-systems/pds-toolkit-react@2.0.0-beta.10(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1))(@pantheon-systems/puck-css@0.26.0(@pantheon-systems/pds-toolkit-react@2.0.0-beta.10(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(@tanstack/react-query@5.104.2(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(@types/react@19.3.0)(react@19.3.1)
-      '@pantheon-systems/pds-toolkit-react': 2.0.0-beta.10(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1)
-      '@pantheon-systems/puck-css': 0.26.0(@pantheon-systems/pds-toolkit-react@2.0.0-beta.10(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(@tanstack/react-query@5.104.2(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@pantheon-systems/p1-ai-chat': 0.11.0(@pantheon-systems/pds-toolkit-react@2.0.0-beta.14(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1))(@pantheon-systems/puck-css@0.26.0(@pantheon-systems/pds-toolkit-react@2.0.0-beta.14(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(@tanstack/react-query@5.104.2(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(@types/react@19.3.0)(react@19.3.1)
+      '@pantheon-systems/pds-toolkit-react': 2.0.0-beta.14(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1)
+      '@pantheon-systems/puck-css': 0.26.0(@pantheon-systems/pds-toolkit-react@2.0.0-beta.14(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(@tanstack/react-query@5.104.2(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@puckeditor/core': 0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))
       cookie: 1.1.1
       launchdarkly-js-client-sdk: 3.9.7
@@ -6332,7 +6332,7 @@ snapshots:
 
   '@pantheon-systems/pds-design-tokens@2.0.0-beta.1': {}
 
-  '@pantheon-systems/pds-toolkit-react@2.0.0-beta.10(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1)':
+  '@pantheon-systems/pds-toolkit-react@2.0.0-beta.14(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1)':
     dependencies:
       '@dnd-kit/core': 6.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@dnd-kit/sortable': 10.0.0(@dnd-kit/core@6.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
@@ -6370,11 +6370,11 @@ snapshots:
       - redux
       - supports-color
 
-  '@pantheon-systems/puck-css@0.26.0(@pantheon-systems/pds-toolkit-react@2.0.0-beta.10(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(@tanstack/react-query@5.104.2(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@pantheon-systems/puck-css@0.26.0(@pantheon-systems/pds-toolkit-react@2.0.0-beta.14(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1))(@puckeditor/core@0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(@tanstack/react-query@5.104.2(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@pantheon-systems/css-client': 0.26.0
       '@pantheon-systems/p1-content-validator': 2.5.0
-      '@pantheon-systems/pds-toolkit-react': 2.0.0-beta.10(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1)
+      '@pantheon-systems/pds-toolkit-react': 2.0.0-beta.14(@types/react@19.3.0)(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(redux@5.0.1)
       '@puckeditor/core': 0.24.0(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(immer@11.2.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))
       '@tanstack/react-query': 5.104.2(react@19.3.1)
       fast-json-patch: 3.1.2(patch_hash=25ebefa74813316903ca26f95ca6582cd57b4433beab190214c8bcfae78b265e)
@@ -7804,7 +7804,7 @@ snapshots:
       prop-types: 15.8.1
       react: 19.3.1
       react-is: 18.3.1
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   dunder-proto@1.0.1:
     dependencies:
