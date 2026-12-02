@@ -42,6 +42,10 @@ export const HeroTablet: StoryObj = heroAt(768, 1024);
 export const HeroSmallLaptop: StoryObj = heroAt(1024, 768);
 export const HeroLaptop: StoryObj = heroAt(1280, 800);
 export const HeroDesktop: StoryObj = heroAt(1440, 900);
+/** A 1080p monitor once the browser's own toolbar is taken off: the screen height the hero has to fit inside. */
+export const HeroDesktopBrowser: StoryObj = heroAt(1920, 950);
+/** Wide and short: the title and buttons must still end above the fold. */
+export const HeroUltrawide: StoryObj = heroAt(2560, 1080);
 export const Footer: StoryObj = { render: () => <SiteFooter /> };
 
 /** Phone width: the two footer links sit side by side and wrap if they must. */
