@@ -203,23 +203,34 @@ export function PlayerBar({ title, album, cover, elapsed, duration, progress, pl
                 </div>
               )}
               <ol>
-                {queue.map((item, i) => (
+                {queue.map((item, i) => {
+                  const isCurrent = item.id === currentId;
+                  return (
                   <li key={item.id} className="flex items-stretch border-b border-line last:border-b-0">
                     <button
                       type="button"
-                      aria-current={item.id === currentId ? "true" : undefined}
+                      aria-current={isCurrent ? "true" : undefined}
                       onClick={() => onSelect?.(item.id)}
                       className={`grid min-w-0 flex-1 grid-cols-[2rem_1fr] items-center gap-2 px-4 py-3 text-left hover:bg-surface ${
-                        item.id === currentId ? "text-magenta" : "text-text"
+                        isCurrent ? "text-magenta" : "text-text"
                       }`}
                     >
                       <span className="text-xs tabular-nums">{String(i + 1).padStart(2, "0")}</span>
                       <span className="min-w-0">
                         <span lang={langOf(item.title)} className="block truncate text-sm font-semibold">{item.title}</span>
-                        {item.subtitle && <span className="block truncate text-xs text-muted">{item.subtitle}</span>}
+                        {isCurrent ? (
+                          // Colour alone must not mark the current row (WCAG 1.4.1). aria-hidden because aria-current already
+                          // tells a screen reader. Shares the subtitle's line so the row keeps its height at 360px.
+                          <span className="flex items-baseline gap-2 text-xs">
+                            <span aria-hidden className="shrink-0 font-semibold uppercase tracking-widest">Now playing</span>
+                            {item.subtitle && <span className="truncate text-muted">{item.subtitle}</span>}
+                          </span>
+                        ) : (
+                          item.subtitle && <span className="block truncate text-xs text-muted">{item.subtitle}</span>
+                        )}
                       </span>
                     </button>
-                    {onRemove && item.id !== currentId && (
+                    {onRemove && !isCurrent && (
                       <button
                         type="button"
                         onClick={() => onRemove(item.id)}
@@ -232,7 +243,8 @@ export function PlayerBar({ title, album, cover, elapsed, duration, progress, pl
                       </button>
                     )}
                   </li>
-                ))}
+                  );
+                })}
               </ol>
             </div>
           )}
