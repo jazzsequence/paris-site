@@ -20,7 +20,7 @@ pre-commit hook (`.githooks/pre-commit`, config in `.reviewer-config.sh`) block 
 
 How this fits the rest of this file:
 - The reviewer is the commit gate. It does not replace the PR, the Storybook approval for `design-system/` (see below),
-  or CI. Open PRs from feature branches off `origin/main`; the owner merges.
+  or CI. Open PRs from feature branches cut from a freshly pulled `main` (`git checkout main && git pull`, not just a fetch; this includes design branches, see below); the owner merges.
 - Per commit the hook runs `pnpm test`, `pnpm lint && pnpm typecheck` and `pnpm build` (`.reviewer-config.sh`; the generated defaults were npm
   and would have failed). Docs-only commits (`.md`, `.mdx`, `.txt`, `.rst`) and commits touching only `.claude/` or `.githooks/` skip all of
   that (`REVIEWER_TEXT_ONLY_PATTERN`, and the reviewer's own skip rule matches); they still need the reviewer's checklist. e2e is not in
@@ -150,15 +150,32 @@ Show map. The published P1 `/privacy` page is a separate copy: it got the same s
 
 - `test-pantheon.yml`: lint, typecheck, unit, build, accessibility (Playwright + axe), Storybook build; then waits for dev / `pr-N` and checks 200. The check retries with a growing delay (5s up to 60s, about 5 minutes in all) because a new `pr-N` hostname can take minutes to resolve (curl reports `000` until it does); each request carries a cache-busting query string.
 - `promote-pantheon.yml`: push to `test` or `live` branch tags `pantheon_test_N` / `pantheon_live_N`.
-- `sync-puck-registry.yml`: needs secrets `CSS_BASE_URL`, `CSS_SITE_ID`, `CSS_REGISTRY_API_KEY`.
+- `sync-puck-registry.yml`: needs secrets `CSS_BASE_URL`, `CSS_SITE_ID`, `CSS_REGISTRY_API_KEY`; skipped for Dependabot pushes (its runs see only Dependabot secrets, and it never edits the registry).
 - `storybook-preview.yml`: per-PR preview at `https://<owner>.github.io/paris-site/pr-N/` (gh-pages; needs
   Pages enabled, which needs a public repo or paid plan).
 - Repo secrets needed: `PANTHEON_MACHINE_TOKEN` (also as a Dependabot secret), plus the three above.
+- `dependabot.yml`: weekly (Monday) npm and GitHub Actions updates, minor and patch grouped, a 14-day cooldown (the "no release under two weeks old" rule; it applies to version updates only, security updates bypass it). TypeScript 7 and ESLint 10 are ignored, with the blockers copied from jazz-nextjs, which runs the same stack: not re-tested here, so lift an entry by trying the update on a PR environment. A `versions:` ignore also hides security-update PRs for that range, so keep Dependabot alerts enabled (a repo setting, not in this file). Dependabot PRs are ordinary PRs into `main`: squash-merge them. `@pantheon-systems/nextjs-cache-handler` is deliberately not ignored (owner's call: 0.11.0 works here); jazz-nextjs runs 0.11.0 with a bounded initialise and keeps live on 0.9.0 after 0.11.0 took its live site down on a large cache, whereas `cacheHandler.mjs` here is unbounded, so revisit if live shows restarts.
 
 ## Design approval workflow
 
 Design work goes on `design-<topic>` branches into a protected `design` branch. Merging the PR is the approval.
 Only approved tokens/components are applied to the site via a PR from `design` to `main`. Dark theme only;
 palette is mall goth x K-pop (neon accents), no blue/gold.
+
+The flow, and why each step is the way it is:
+1. **Cut the branch from a freshly pulled `main`, never from `design`.** `design` can lag behind `main`; a branch cut from it carries that lag, and the later apply merge then has to reconcile two diverged histories (it once reverted newer text in `CLAUDE.md` and the coverage test).
+2. **Open the PR into `design`** with the Storybook preview link. The owner's merge of that PR is the design approval. Merge it with a **merge commit**, so `design` picks up `main`'s history along with the change.
+3. **Apply it:** pull `main`, cut a branch from it, merge `origin/design` into it, and open a PR into `main`. Merge it with a **merge commit**, so `design` becomes an ancestor of `main` and the next design PR does not conflict. If the merge conflicts, resolve it deliberately and then check the whole tree: `git diff origin/main` must list only the intended files, and `git diff origin/design -- design-system .storybook` must be empty. Never rely on `-X theirs` alone; it silently takes `design`'s older text.
+4. **Wire it up** (the site code that uses the new component or prop) in a separate PR into `main` once the apply has merged.
+
+**Merge method, stated on every PR.** The repo default is squash, and the owner squashes unless told otherwise. So the first line of every PR body Claude opens is `**Merge method: MERGE COMMIT**` or `**Merge method: SQUASH**`, and the message that hands over the link says the same.
+
+| PR | Merge method |
+|---|---|
+| `design-<topic>` into `design` | Merge commit |
+| `design` into `main` (apply) | Merge commit |
+| Anything else into `main` (code, content, docs, CI, wiring) | Squash |
+
+Squashing either design-flow leg is what produced repeated conflicts on the apply merge (#44 to #45, #47 to #48).
 The blackletter face (UnifrakturCook) is an accent for kickers only. The name PARIS is always capitals in Unbounded at -0.05em (`Wordmark` component, `--font-wordmark`), flat colour,
 never the gothic font. Headings use Encode Sans Expanded 800 at about -0.04em (`--font-display`); Unbounded is reserved for the wordmark.

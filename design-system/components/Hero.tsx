@@ -25,8 +25,10 @@ export function Hero({
   return (
     // The photo is portrait and the hero is landscape, so only a slice of it shows. Height follows width
     // (56vw) so the face stays in frame on wide monitors, and the fade is limited to the bottom third so it
-    // never reaches the face. A separate left shade keeps the title readable over the hair.
-    <section className="relative isolate grid min-h-[max(80vh,56vw)] items-end overflow-hidden">
+    // never reaches the face. A separate left shade keeps the title readable over the hair. From lg up the height is
+    // capped at the screen height less the header (5rem), because the text sits at the bottom of the hero and on a
+    // wide, short screen 56vw is taller than the screen, which pushed the title and buttons below the fold.
+    <section className="relative isolate grid min-h-[max(80vh,56vw)] items-end overflow-hidden lg:min-h-[min(max(80vh,56vw),calc(100svh-5rem))]">
       <img src={assetUrl(image)} alt="" width={1024} height={1536} fetchPriority="high" decoding="async" className="absolute inset-0 -z-20 size-full object-cover object-[50%_6%]" />
       <div className="absolute inset-0 -z-10 bg-gradient-to-t from-void via-void/70 via-[14%] to-transparent to-[34%]" aria-hidden />
       <div className="absolute inset-0 -z-10 bg-gradient-to-r from-void/95 via-void/75 via-[45%] to-transparent to-[78%] max-lg:hidden" aria-hidden />
