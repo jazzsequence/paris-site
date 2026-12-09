@@ -10,10 +10,6 @@ updates:
       interval: "weekly"
       day: "monday"
     open-pull-requests-limit: 10
-    # Project rule: do not adopt a release less than two weeks old (maplibre-gl is pinned exactly for this reason).
-    # Security updates ignore the cooldown.
-    cooldown:
-      default-days: 14
     # Blocked majors. Each one was observed in jazz-nextjs, which runs the same Next.js on Pantheon stack. They have
     # not been re-tested here, so lift an entry by trying the update on a PR environment. Each is scoped to the one
     # known-bad line, so the next line still opens a PR. NOTE: a `versions:` ignore also suppresses security-update PRs
