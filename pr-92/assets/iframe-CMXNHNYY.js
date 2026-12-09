@@ -1,1 +1,0 @@
-import{t as e}from"./iframe-MCY1ASIC.js";e();
