@@ -1,5 +1,6 @@
 import { useState } from "react";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
+import { expect } from "storybook/test";
 
 import { PlayerBar, type RepeatMode } from "./PlayerBar";
 
@@ -43,6 +44,15 @@ const queue = [
   { id: "c", title: "Don’t ask what I am", subtitle: "Well Enough" },
 ];
 export const WithQueue: Story = { args: { queue, currentId: "b", onRemove: () => {}, onClear: () => {} } };
+
+/** The queue panel open (its state is internal, so the play function clicks the toggle). The current row says "Now playing" in words, as a small muted caption above the title, as well as in magenta. Check it at the mobile and desktop viewports. */
+export const QueueOpen: Story = {
+  args: { queue, currentId: "b", onRemove: () => {}, onClear: () => {} },
+  play: async ({ canvas, userEvent }) => {
+    await userEvent.click(canvas.getByRole("button", { name: /^Queue/ }));
+    await expect(canvas.getByText("Now playing")).toBeVisible();
+  },
+};
 
 // Shown for a few seconds after a track is added to the queue (the player owns the timer).
 export const TrackAdded: Story = { args: { queue, currentId: "b", notice: "Added Don’t ask what I am to the queue" } };
