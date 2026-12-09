@@ -215,17 +215,14 @@ export function PlayerBar({ title, album, cover, elapsed, duration, progress, pl
                     >
                       <span className="text-xs tabular-nums">{String(i + 1).padStart(2, "0")}</span>
                       <span className="min-w-0">
-                        <span lang={langOf(item.title)} className="block truncate text-sm font-semibold">{item.title}</span>
-                        {item.id === currentId ? (
-                          // Colour alone cannot mark the playing track (WCAG 1.4.1), so it also says so in words. aria-hidden:
-                          // the button already has aria-current, so a screen reader would hear it twice. It inherits the row's magenta.
-                          <span className="flex items-baseline gap-2 text-xs">
-                            <span aria-hidden className="shrink-0 font-semibold uppercase tracking-widest">Now playing</span>
-                            {item.subtitle && <span className="min-w-0 truncate text-muted">{item.subtitle}</span>}
-                          </span>
-                        ) : (
-                          item.subtitle && <span className="block truncate text-xs text-muted">{item.subtitle}</span>
+                        {item.id === currentId && (
+                          // Colour alone cannot mark the playing track (WCAG 1.4.1), so it also says so in words. It sits on its own
+                          // line above the title: beside the album it read as "Now playing <album>". aria-hidden: the button already
+                          // has aria-current, so a screen reader would hear it twice. It inherits the row's magenta.
+                          <span aria-hidden className="block text-xs font-semibold uppercase tracking-widest">Now playing</span>
                         )}
+                        <span lang={langOf(item.title)} className="block truncate text-sm font-semibold">{item.title}</span>
+                        {item.subtitle && <span className="block truncate text-xs text-muted">{item.subtitle}</span>}
                       </span>
                     </button>
                     {onRemove && item.id !== currentId && (

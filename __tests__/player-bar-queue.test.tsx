@@ -39,10 +39,13 @@ describe("PlayerBar queue, current track", () => {
     expect(html().match(/aria-current="true"/g)).toHaveLength(1);
   });
 
-  it("keeps the album next to the label and the magenta highlight on the row", () => {
+  it("puts the label on its own line above the title, so it never reads as part of the album name", () => {
     const row = html().split("<li ").find((li) => li.includes("Now playing")) ?? "";
     expect(row).toContain("text-magenta");
-    expect(row).toContain("Well Enough");
+    // Its own block element, before the title, and not in the same element as the album.
+    expect(row).toMatch(/<span aria-hidden="true" class="block [^"]*">Now playing<\/span><span[^>]*>Second Shift<\/span>/);
+    expect(row).toContain('<span class="block truncate text-xs text-muted">Well Enough</span>');
+    expect(row).not.toMatch(/Now playing<\/span><span[^>]*>Well Enough/);
   });
 
   it("works for a current track with no subtitle", () => {
@@ -55,5 +58,10 @@ describe("PlayerBar queue, current track", () => {
     expect(others).toHaveLength(2);
     expect(others[0]).toContain('<span class="block truncate text-xs text-muted">Well Enough</span>');
     expect(others[0]).toContain("text-text");
+    // Apart from the label, the current row is built the same as the others.
+    const current = rows.find((li) => li.includes("Now playing")) ?? "";
+    expect(current.replace(/<span aria-hidden="true"[^>]*>Now playing<\/span>/, "").replace("text-magenta", "text-text").replace(' aria-current="true"', "").replace(/>\d\d</, ">xx<")).toBe(
+      others[0].replace(/>\d\d</, ">xx<").replace("Say when", "Second Shift"),
+    );
   });
 });
