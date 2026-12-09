@@ -48,6 +48,18 @@ describe("PlayerBar queue, current track", () => {
     expect(row).not.toMatch(/Now playing<\/span><span[^>]*>Well Enough/);
   });
 
+  it("is a small muted caption, not styled like the song title", () => {
+    const row = html().split("<li ").find((li) => li.includes("Now playing")) ?? "";
+    const label = row.match(/<span aria-hidden="true" class="([^"]*)">Now playing/)?.[1] ?? "";
+    const title = row.match(/<span[^>]*class="([^"]*)">Second Shift/)?.[1] ?? "";
+    // The title is text-sm and semibold; the label must be smaller, regular weight, and not set in the title's emphasis.
+    expect(title).toContain("text-sm");
+    expect(title).toContain("font-semibold");
+    expect(label).toContain("text-[0.65rem]");
+    expect(label).not.toMatch(/text-sm|text-base|font-(semibold|bold|medium)|text-magenta/);
+    expect(label).toContain("text-muted");
+  });
+
   it("works for a current track with no subtitle", () => {
     expect(html({ currentId: "c" })).toContain("Now playing");
   });

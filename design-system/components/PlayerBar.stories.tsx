@@ -45,7 +45,7 @@ const queue = [
 ];
 export const WithQueue: Story = { args: { queue, currentId: "b", onRemove: () => {}, onClear: () => {} } };
 
-/** The queue panel open (its state is internal, so the play function clicks the toggle). The current row says "Now playing" in words, on its own line above the title, as well as in magenta. Check it at the mobile and desktop viewports. */
+/** The queue panel open (its state is internal, so the play function clicks the toggle). The current row says "Now playing" in words, as a small muted caption above the title, as well as in magenta. Check it at the mobile and desktop viewports. */
 export const QueueOpen: Story = {
   args: { queue, currentId: "b", onRemove: () => {}, onClear: () => {} },
   play: async ({ canvas, userEvent }) => {
