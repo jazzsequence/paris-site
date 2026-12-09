@@ -7,3 +7,26 @@ allowBuilds:
 
 patchedDependencies:
   fast-json-patch@3.1.1: patches/fast-json-patch@3.1.1.patch
+
+# Security fixes for transitive dependencies that no Dependabot version PR reaches (the parents pin the vulnerable
+# line, or a caret on a 0.x version cannot cross a minor). Each key matches only the vulnerable range, so it stops
+# applying on its own once a parent moves past it; delete the entry then. Fix versions are exact, not ranges, so a
+# later install cannot float past what was tested.
+#   cross-spawn           via eslint (dev only)
+#   decode-uri-component  via @pantheon-systems/cpub-sdk-core > query-string (^0.4.1 cannot reach 0.5)
+#   dompurify, undici     via @pantheon-systems/puck-css > isomorphic-dompurify (> jsdom)
+#   fast-xml-parser       via @pantheon-systems/nextjs-cache-handler > @google-cloud/storage
+#   follow-redirects      via @pantheon-systems/cpub-sdk-core > axios
+#   glob, minimatch       via @storybook/nextjs-vite (dev only)
+#   postcss-selector-parser  via @tailwindcss/typography (pins 6.0.10 exactly)
+# Not listed: zod 3.x (the only patched version is 4.6.6, a major jump for cpub-sdk-core and @atproto/api).
+overrides:
+  "cross-spawn@<7.1.1": 7.1.1
+  "decode-uri-component@<0.5.1": 0.5.1
+  "dompurify@<3.5.0": 3.5.0
+  "fast-xml-parser@<5.12.1": 5.12.1
+  "follow-redirects@<1.16.2": 1.16.2
+  "glob@<14.0.6": 14.0.6
+  "minimatch@>=10.0.0 <11.0.12": 11.0.12
+  "postcss-selector-parser@<6.1.5": 6.1.5
+  "undici@<7.30.1": 7.30.1
