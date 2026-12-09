@@ -215,6 +215,13 @@ export function PlayerBar({ title, album, cover, elapsed, duration, progress, pl
                     >
                       <span className="text-xs tabular-nums">{String(i + 1).padStart(2, "0")}</span>
                       <span className="min-w-0">
+                        {item.id === currentId && (
+                          // Colour alone cannot mark the playing track (WCAG 1.4.1), so it also says so in words. It sits on its own
+                          // line above the title: beside the album it read as "Now playing <album>". aria-hidden: the button already
+                          // has aria-current, so a screen reader would hear it twice. It is styled as a small muted caption, not like the
+                          // title (magenta, semibold, larger), so the title stays the one emphasised thing in the row.
+                          <span aria-hidden className="block text-[0.65rem] uppercase leading-3 tracking-widest text-muted">Now playing</span>
+                        )}
                         <span lang={langOf(item.title)} className="block truncate text-sm font-semibold">{item.title}</span>
                         {item.subtitle && <span className="block truncate text-xs text-muted">{item.subtitle}</span>}
                       </span>
