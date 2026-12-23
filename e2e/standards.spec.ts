@@ -118,7 +118,8 @@ test.describe("page metadata", () => {
   test("Korean lyrics are marked with their language", async ({ page }) => {
     await page.goto("/lyrics/banmal");
     await expect(page.locator("h1")).toHaveAttribute("lang", "ko");
-    expect(await page.locator('p[lang="ko"]').count()).toBeGreaterThanOrEqual(8);
+    // Glossed songs mark each line (a span per line); unglossed ones mark the whole section (a p). Count both.
+    expect(await page.locator(':is(p, span)[lang="ko"]').count()).toBeGreaterThanOrEqual(8);
   });
 
   test("Korean titles are marked with their language", async ({ page }) => {
