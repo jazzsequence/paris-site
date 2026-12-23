@@ -79,7 +79,7 @@ How this fits the rest of this file:
   code version in `app/(site)/bio/`, `data/tour.json` and `data/merch.json`.
 - **Where the rest of the content lives:** the public pages are code under `app/(site)/` with content in the repo:
   `data/albums.json` (albums, tracks, an optional `gallery` of extra art per album, `unreleased` pseudo-album with no `year`), `data/tour.json` and `data/merch.json` (fallbacks),
-  `content/lyrics/*.md` (frontmatter `title`/`album`/`track`, `### Label` sections), `content/press/interview.md`.
+  `content/lyrics/*.md` (frontmatter `title`/`album`/`track`, `### Label` sections, optional per-line translation `{reading | English}` that `LyricsBlock` shows beside the line), `content/press/interview.md`.
   To add a song: add it to
   `data/albums.json`, upload `<album>/<NN>-<slug>.m4a` to the bucket, add `content/lyrics/<slug>.md` if it has lyrics.
   P1 pages render inside the `(site)` layout (the catch-all lives under it). That layout supplies the header, footer and player, so a P1 page needs no header or footer block (an Article-only page like `/press` has both). The editor canvas has no layout, so `puckRoot.render` (`components/puck/root.tsx`) wraps the page in the real `SiteHeader` and `SiteFooter` there only (`puck.isEditing`), locked with `inert`, so pages can be built as they will look; on the public site the root adds nothing, so they never double up.
