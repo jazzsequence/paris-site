@@ -1,9 +1,15 @@
 import { langOf } from "../lang";
-export type LyricSection = { label: string; lines: string[] };
+
+/** A gloss for a line in another language: how it is read (romanized), and what it means in English. */
+export type LineNote = { reading: string; english: string };
+/** `notes[i]` belongs to `lines[i]`. A section with no notes renders as plain lines. */
+export type LyricSection = { label: string; lines: string[]; notes?: (LineNote | undefined)[] };
 
 export function LyricsBlock({ title, album, sections }: { title: string; album?: string; sections: LyricSection[] }) {
+  const glossed = sections.some((s) => s.notes?.some(Boolean));
   return (
-    <article className="mx-auto max-w-xl space-y-10">
+    // Wider when a song has glosses, so the notes have a column beside the lines instead of squeezing them.
+    <article className={`mx-auto space-y-10 ${glossed ? "max-w-3xl" : "max-w-xl"}`}>
       <header className="space-y-2">
         {album && <p className="font-gothic text-2xl text-magenta">{album}</p>}
         <h1 lang={langOf(title)} className="text-chrome font-display text-4xl font-extrabold uppercase leading-none tracking-[-0.04em] md:text-5xl">{title}</h1>
@@ -11,7 +17,34 @@ export function LyricsBlock({ title, album, sections }: { title: string; album?:
       {sections.map((s, i) => (
         <section key={`${i}-${s.label}`} className="space-y-3">
           {s.label && <h2 className="font-display text-xs uppercase tracking-[0.25em] text-violet">{s.label}</h2>}
-          <p lang={langOf(s.lines.join(" "))} className="whitespace-pre-line text-lg leading-8">{s.lines.join("\n")}</p>
+          {s.notes?.some(Boolean) ? (
+            <div className="text-lg leading-8">
+              {s.lines.map((line, j) => {
+                const note = s.notes?.[j];
+                const lang = langOf(line);
+                return (
+                  // From md up a glossed line is two columns, the lyric and its note; below that the note sits under the line.
+                  <div key={j} className={note ? "md:grid md:grid-cols-[minmax(0,1fr)_minmax(0,17rem)] md:items-baseline md:gap-x-8" : undefined}>
+                    <span lang={lang} className="block min-h-8 whitespace-pre-line">{line}</span>
+                    {note && (
+                      <span className="block pb-1 pl-4 text-sm leading-6 text-muted max-md:border-l max-md:border-line md:pl-0">
+                        {note.reading && (
+                          <>
+                            {/* The reading is the line's own language written in Latin letters (ko-Latn, ja-Latn). */}
+                            <span lang={lang ? `${lang}-Latn` : undefined} className="italic">{note.reading}</span>
+                            {" · "}
+                          </>
+                        )}
+                        {note.english}
+                      </span>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          ) : (
+            <p lang={langOf(s.lines.join(" "))} className="whitespace-pre-line text-lg leading-8">{s.lines.join("\n")}</p>
+          )}
         </section>
       ))}
     </article>
