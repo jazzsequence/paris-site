@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "@fontsource-variable/space-grotesk": "^5.3.1",
-    "@fontsource-variable/unbounded": "^5.3.1",
+    "@fontsource-variable/unbounded": "^6.0.0",
     "@fontsource/unifrakturcook": "^5.3.1",
     "@pantheon-systems/cpub-react-sdk": "^5.2.1",
     "@pantheon-systems/css-client": "^0.35.0",
