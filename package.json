@@ -34,7 +34,7 @@
     "@tailwindcss/typography": "^0.5.16",
     "aws4fetch": "^1.0.20",
     "classnames": "^2.5.1",
-    "maplibre-gl": "6.23.0",
+    "maplibre-gl": "6.23.1",
     "next": "^16.5.3",
     "postcss": "^8.5.35",
     "qrcode.react": "^4.2.0",
