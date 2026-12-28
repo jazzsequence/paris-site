@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-ltQkTZr0.js";var t;function e(){return(e=n((()=>{t=n=>/[ᄀ-ᇿ㄰-㆏가-힯]/.test(n)?`ko`:/[぀-ヿ]/.test(n)?`ja`:void 0})))()}export{t as n,e as t};
