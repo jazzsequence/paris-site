@@ -19,7 +19,7 @@
     "build-storybook": "node scripts/copy-maplibre-worker.mjs && storybook build -o storybook-static"
   },
   "dependencies": {
-    "@fontsource-variable/space-grotesk": "^5.3.1",
+    "@fontsource-variable/space-grotesk": "^6.0.0",
     "@fontsource-variable/unbounded": "^5.3.1",
     "@fontsource/unifrakturcook": "^5.3.1",
     "@pantheon-systems/cpub-react-sdk": "^5.2.1",
